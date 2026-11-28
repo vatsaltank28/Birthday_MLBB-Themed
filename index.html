@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07152D">
+<title>Happy Birthday, Odette</title>
+<meta name="description" content="460 days of memories. A Mobile Legends birthday gift for Odette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.replace('no-js','js')</script>
+</head>
+<body class="locked">
+<!-- psst… whoever is reading the source: STILL ANGRY that u left MLBB. -->
+
+<div class="bg-aurora" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="cursor" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div>
+<div id="portal" aria-hidden="true"></div>
+<div id="banner" aria-hidden="true"></div>
+<div id="swan" aria-hidden="true"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div id="readbar" aria-hidden="true"><i></i></div>
+
+<!-- reusable magic seal -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="seal" viewBox="0 0 400 400">
+      <g fill="none" stroke="#8DEBFF" stroke-width="1">
+        <g class="r1"><circle cx="200" cy="200" r="190" stroke-opacity=".6"/><circle cx="200" cy="200" r="178" stroke-dasharray="2 6"/>
+          <path id="runepath" d="M200,200 m-165,0 a165,165 0 1,1 330,0 a165,165 0 1,1 -330,0" stroke="none"/>
+          <text font-family="Cinzel" font-size="13" fill="#8DEBFF" fill-opacity=".7" letter-spacing="6"><textPath href="#runepath">✦ SWAN SONG ✦ BLUE NOVA ✦ AVIAN AUTHORITY ✦ 460 DAYS ✦ HAPPY BIRTHDAY ODETTE ✦</textPath></text></g>
+        <g class="r2" stroke="#B7B5F5"><circle cx="200" cy="200" r="140"/>
+          <polygon points="200,62 320,270 80,270" stroke-opacity=".7"/><polygon points="200,338 80,130 320,130" stroke-opacity=".7"/></g>
+        <g class="r3"><circle cx="200" cy="200" r="96" stroke-dasharray="14 8"/><circle cx="200" cy="200" r="60" stroke-opacity=".5"/>
+          <rect x="158" y="158" width="84" height="84" transform="rotate(45 200 200)" stroke-opacity=".6"/></g>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<nav class="nav" id="nav" aria-label="Sections">
+  <a href="#hero"><span>🦢</span><b>Odette</b></a>
+  <a href="#story"><span>⏳</span><b>Our Story</b></a>
+  <a href="#memories"><span>📸</span><b>Memories</b></a>
+  <a href="#jokes"><span>😂</span><b>Inside Jokes</b></a>
+  <a href="#letter"><span>💌</span><b>Letter</b></a>
+  <a href="#cake"><span>🎂</span><b>Cake</b></a>
+</nav>
+<button class="sound" id="sound" aria-label="Toggle music" aria-pressed="false">🔇</button>
+
+<main>
+
+<!-- ============ 01 INTRO ============ -->
+<section id="intro">
+  <video class="bgvid" src="assets/video/odette_intro.mp4" poster="assets/video/odette_intro.jpg" muted playsinline loop autoplay preload="auto"></video>
+  <div class="veil"></div>
+  <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+  <div class="intro-inner">
+    <p class="kicker" data-intro>✦ A Mobile Legends Birthday ✦</p>
+    <h1 class="intro-name shine" data-intro aria-label="Odette">ODETTE</h1>
+    <p class="intro-line" data-intro>Some stories begin with a match.<br>Ours began with Mobile Legends.</p>
+    <p class="intro-sub" data-intro>460 Days · Countless Memories · One Very Special Person</p>
+    <button class="cta" id="enter" data-intro>ENTER YOUR LITTLE WORLD ♡</button>
+  </div>
+  <div class="scrollcue" aria-hidden="true">SCROLL<i></i></div>
+</section>
+
+<!-- ============ 02 HERO ============ -->
+<section id="hero">
+  <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+  <div class="wrap">
+    <p class="kicker rv">Hero Selected</p>
+    <div class="hero-card rv" style="margin-top:18px">
+      <div class="hero-portrait">
+        <video class="lazyvid" data-src="assets/video/odette_art.mp4" poster="assets/video/odette_art.jpg" muted playsinline loop preload="none" aria-label="Odette skin artwork"></video>
+        <div class="hero-text">
+          <span class="hero-role">🦢 Mage · Birthday Girl</span>
+          <h2 class="hero-title shine">THE SWAN PRINCESS</h2>
+          <p class="hero-tag">Today, the spotlight belongs to you.</p>
+        </div>
+      </div>
+    </div>
+    <p class="hero-hb rv">Happy Birthday, Odette</p>
+    <div class="skills">
+      <article class="skill frame rv"><video class="lazyvid" data-src="assets/video/avian.mp4" poster="assets/video/avian.jpg" muted playsinline loop preload="none"></video>
+        <div class="tx"><span class="k">Passive</span><h4>Avian Authority</h4><p>Swans strike everyone she hits. Basically how she wins arguments.</p></div></article>
+      <article class="skill frame rv"><video class="lazyvid" data-src="assets/video/nova.mp4" poster="assets/video/nova.jpg" muted playsinline loop preload="none"></video>
+        <div class="tx"><span class="k">Skill 1</span><h4>Blue Nova</h4><p>Long-range damage. Same range as her one-word replies.</p></div></article>
+      <article class="skill frame rv"><video class="lazyvid" data-src="assets/video/charm_intro.mp4" poster="assets/video/charm_intro.jpg" muted playsinline loop preload="none"></video>
+        <div class="tx"><span class="k">Skill 2</span><h4>Spinning Vortex</h4><p>Roots enemies in place. Also works on whoever waits for her call.</p></div></article>
+      <article class="skill frame rv"><video class="lazyvid" data-src="assets/video/swansong.mp4" poster="assets/video/swansong.jpg" muted playsinline loop preload="none"></video>
+        <div class="tx"><span class="k">Ultimate</span><h4>Swan Song</h4><p>Team-fight wipe. Today's version: unlimited birthday mode.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 STORY ============ -->
+<section id="story">
+  <div class="wrap">
+    <div class="divider rv">✦</div>
+    <p class="kicker rv">Our Story</p>
+    <h2 class="h2 rv">HOW A RANDOM MATCH BECAME A <span class="shine">460-DAY</span> STORY</h2>
+    <p class="lead rv">Who would've thought that a random Mobile Legends match would turn into all of this?</p>
+    <div class="counters">
+      <div class="counter frame rv"><div class="n shine" data-count="460">460</div><div class="l">Days</div></div>
+      <div class="counter frame rv"><div class="n shine" data-count="11040">11,040</div><div class="l">Hours</div></div>
+      <div class="counter frame rv"><div class="n shine" data-count="662400">662,400</div><div class="l">Minutes</div></div>
+    </div>
+    <p class="counter-note rv">(approximately, plus an unreasonable amount of nonsense)</p>
+  </div>
+  <div class="tl" id="timeline" aria-label="Timeline of our friendship"></div>
+  <div class="tl-dots" id="tlDots" aria-hidden="true"></div>
+  <p class="swipe-hint">← SWIPE THROUGH THE CHAPTERS →</p>
+</section>
+
+<!-- ============ FAVOURITE MEMORY ============ -->
+<section id="fav">
+  <div class="wrap">
+    <p class="kicker rv">✦ Rare Drop · Legendary Memory ✦</p>
+    <h2 class="h2 rv">ONE OF MY <span class="shine">GOOD MEMORIES</span></h2>
+    <figure class="fav-card rv">
+      <div class="fav-glow" aria-hidden="true"></div>
+      <button class="fav-pic" data-zoom="assets/img/fav.jpg" data-cap="One of my good memories 💗">
+        <img loading="lazy" src="assets/img/fav.jpg" alt="One of my favourite memories with Odette" width="1190" height="380">
+        <span class="fav-badge">★ FAVOURITE</span>
+      </button>
+      <figcaption>
+        <span class="fav-hand">"Just another boring college day"… that somehow became one of my favourite ones.</span>
+        <span class="fav-sub">Saved in the vault. Never deleting this one.</span>
+      </figcaption>
+    </figure>
+  </div>
+  <span class="egg" aria-hidden="true">still</span>
+</section>
+
+<!-- ============ CINEMATIC INTERLUDE ============ -->
+<section class="cine" id="cine1" aria-label="Interlude">
+  <video class="lazyvid" data-src="assets/video/cine_a.mp4" poster="assets/video/cine_a.jpg" muted playsinline loop preload="none"></video>
+  <div class="veil"></div>
+  <div class="q"><p class="rv">"We weren't exactly professional gamers…"</p><p class="rv" style="margin-top:10px">"…but we were definitely professional time-wasters."</p><small class="rv">and I wouldn't exchange those moments for anything</small></div>
+</section>
+
+<!-- ============ 04 PLAYER CARD ============ -->
+<section id="player">
+  <div class="wrap">
+    <p class="kicker rv">Personal Zone</p>
+    <h2 class="h2 rv">PLAYER: <span class="shine">TATSU?</span></h2>
+    <p class="lead rv">5 years in the Land of Dawn. Proof, in her own screenshots.</p>
+    <div class="stats">
+      <div class="stat frame rv"><div class="n shine" data-count="6421">6,421</div><div class="l">Matches Played</div></div>
+      <div class="stat frame rv"><div class="n shine" data-count="7128">7,128</div><div class="l">Likes</div></div>
+      <div class="stat frame rv"><div class="n shine" data-count="258">258</div><div class="l">Skins Owned</div></div>
+      <div class="stat frame rv"><div class="n shine" data-count="217">217</div><div class="l">Wins (Prev. Seasons)</div></div>
+    </div>
+    <div class="cards2">
+      <button class="shot frame rv" data-zoom="assets/img/showcase.jpg" data-cap="Renowned Collector III"><img loading="lazy" src="assets/img/showcase.jpg" alt="TATSU?'s skin showcase" width="1280" height="581"><span class="fc"><b>Renowned Collector III.</b> A vault of goddesses. 58,620 collection points.</span></button>
+      <button class="shot frame rv" data-zoom="assets/img/history.jpg" data-cap="Match History"><img loading="lazy" src="assets/img/history.jpg" alt="TATSU?'s match history" width="1280" height="581"><span class="fc"><b>Match History.</b> 14 kills, 1 death, MVP. The swan does not miss.</span></button>
+    </div>
+    <div class="affinity">
+      <button class="shot frame rv" data-zoom="assets/img/affinity.jpg" data-cap="TATSU?'s Affinity"><img loading="lazy" src="assets/img/affinity.jpg" alt="TATSU?'s affinity board" width="1280" height="581"><span class="fc"><b>TATSU?'s Affinity.</b> The most exclusive lobby in the Land of Dawn.</span></button>
+      <div class="rv">
+        <p class="kicker" style="text-align:left;margin-bottom:12px">Achievement Unlocked</p>
+        <div class="achv"><div class="em">🏆</div><div><b>LEGENDARY: Affinity Partner</b><span>Drop rate: 0.0001%. Rarer than a Legend skin on the first draw.</span></div></div>
+        <div class="achv"><div class="em">🎖️</div><div><b>Honour Rank: MAX</b><span>A slot on her affinity board counts as a career achievement. It's going on my resume.</span></div></div>
+        <div class="achv"><div class="em">⚔️</div><div><b>Buff Received: Swan's Blessing</b><span>+100% luck, +50% laughs, permanent carry protection. Cooldown: none.</span></div></div>
+        <div class="achv"><div class="em">💎</div><div><b>Title: Certified Lucky One</b><span>Some people grind 6,000 matches for Mythic. I just got lucky enough to know you.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 MEMORIES ============ -->
+<section id="memories">
+  <div class="wrap">
+    <div class="divider rv">✦</div>
+    <p class="kicker rv">The Memory Vault</p>
+    <h2 class="h2 rv">OUR LITTLE COLLECTION OF <span class="shine">CHAOS</span></h2>
+    <p class="lead rv">Tap anything to open it. Swipe to browse.</p>
+    <div class="filters" id="filters" role="tablist" aria-label="Filter memories"></div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<!-- ============ KILL STREAK STRIP ============ -->
+<section id="streak" style="padding-top:20px">
+  <p class="kicker rv">Highlight Reel</p>
+  <h2 class="h2 rv" style="margin-bottom:26px">SWAN PRINCESS <span class="shine">ON A RAMPAGE</span></h2>
+  <div class="streak">
+    <figure class="rv"><video class="lazyvid" data-src="assets/video/doublekill.mp4" poster="assets/video/doublekill.jpg" muted playsinline loop preload="none"></video><figcaption>DOUBLE KILL</figcaption></figure>
+    <figure class="rv"><video class="lazyvid" data-src="assets/video/charm_ult.mp4" poster="assets/video/charm_ult.jpg" muted playsinline loop preload="none"></video><figcaption>SWAN SONG</figcaption></figure>
+    <figure class="rv"><video class="lazyvid" data-src="assets/video/legendary.mp4" poster="assets/video/legendary.jpg" muted playsinline loop preload="none"></video><figcaption>LEGENDARY</figcaption></figure>
+    <figure class="rv"><video class="lazyvid" data-src="assets/video/kagura.mp4" poster="assets/video/kagura.jpg" muted playsinline loop preload="none"></video><figcaption>LOBBY SQUAD</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 06 INSIDE JOKES ============ -->
+<section id="jokes">
+  <div class="wrap">
+    <div class="divider rv">✦</div>
+    <p class="kicker rv">Top Secret</p>
+    <h2 class="h2 rv">CLASSIFIED FRIENDSHIP <span class="shine">RECORDS</span></h2>
+    <p class="lead rv">Some things should probably remain undocumented. Unfortunately, I made a website.</p>
+
+    <div class="jokes">
+      <!-- CCTV -->
+      <article class="joke frame rv">
+        <div class="top"><span>File 01 · Surveillance Dept.</span><span class="rec">REC</span></div>
+        <div class="cctv" aria-hidden="true">
+          <img loading="lazy" src="assets/thumb/IMG20260815171239.jpg" alt="">
+          <div class="box"></div>
+          <div class="hud"><div class="row"><span>CAM-01 · ODT</span><span id="cctvClock">00:00:00</span></div><div class="row"><span>PRIVATE FEED</span><span>LIVE ●</span></div></div>
+        </div>
+        <div class="in">
+          <span class="toast">ODT-01: SUBJECT DETECTED</span>
+          <h3>HOW DO YOU ALWAYS KNOW?</h3>
+          <p>At this point, you probably think I have CCTV cameras installed around you. Monitoring your every move, predicting your next decision, and somehow knowing what's happening before you even tell me.</p>
+          <p>Don't worry, though. <b>The cameras are exclusively installed for you.</b> Nobody else is being monitored.</p>
+          <p>Your privacy is safe. Your personal surveillance department is fully operational. :))</p>
+        </div>
+      </article>
+
+      <!-- EDIBLE -->
+      <article class="joke frame rv">
+        <div class="top"><span>File 02 · Linguistics Dept.</span><span>⚠ Incident</span></div>
+        <div class="dict" id="dict">
+          <div class="w"><s>EDIBLE</s><span class="fix">eligible</span></div>
+          <div class="pos">adj. /ˈɛd.ɪ.bəl/ · <i>Odette Dictionary, 1st ed.</i></div>
+          <div class="def">1. (standard) fit to be eaten.<br>2. (Odette) qualified for something. Apparently.</div>
+        </div>
+        <div class="in">
+          <h3>EDIBLE. NOT ELIGIBLE.</h3>
+          <p>I repeat. <b>EDIBLE.</b> I don't think I'll ever recover from that one.</p>
+          <p>There are probably several other entries in your personal dictionary that deserve to be documented, but unfortunately, my memory isn't as powerful as my CCTV system.</p>
+          <p>Some people make spelling mistakes. Some people invent entirely new vocabulary. You, apparently, are <b>an innovator in the English language.</b></p>
+        </div>
+      </article>
+
+      <!-- DISAPPEARANCE -->
+      <article class="joke frame rv">
+        <div class="top"><span>File 03 · Missing Persons</span><span>Lobby 1/5</span></div>
+        <div class="lobby" aria-hidden="true">
+          <div class="slot me"><b>🎮</b>Vatsal<br>Waiting…</div>
+          <div class="slot empty"><b>🦢</b>TATSU?<br>Offline</div>
+          <div class="slot"><b>＋</b>Invite</div><div class="slot"><b>＋</b>Invite</div><div class="slot"><b>＋</b>Invite</div>
+        </div>
+        <div class="in">
+          <h3>THE GREAT DISAPPEARANCE</h3>
+          <p>Mobile Legends? <b>Gone.</b> Roblox? <b>Occasionally missing.</b> Calls? Apparently an extremely premium feature that requires a subscription.</p>
+          <p>And you? Busy living your independent protagonist life, playing games by yourself and conveniently forgetting that you once had a teammate.</p>
+          <p>I went from being your gaming partner to becoming <b>a historical figure in your gaming career.</b></p>
+          <button class="reconnect" id="reconnect">⟳ RECONNECT TEAMMATE</button>
+          <div class="reconnect-msg" id="reconnectMsg" aria-live="polite"></div>
+        </div>
+      </article>
+
+      <!-- TROLL -->
+      <article class="joke frame rv">
+        <div class="top"><span>File 04 · Strategy Dept.</span><span>Under review</span></div>
+        <div class="badges">
+          <div class="bdg"><div class="e">🤡</div>Unlocked<b>Professional Troll</b></div>
+          <div class="bdg lock"><div class="e">🧠</div>Under Investigation<b>Strategic Genius</b></div>
+          <div class="bdg"><div class="e">⏰</div>Unlocked<b>Night Owl Duo</b></div>
+          <div class="bdg"><div class="e">🗣️</div>Unlocked<b>Strategy Argument Champion</b></div>
+        </div>
+        <div class="in">
+          <h3>STRATEGIES THAT SHOULD NEVER HAVE WORKED</h3>
+          <p>All those troll games, ridiculous strategies, questionable decisions, and matches where winning was probably the least important thing.</p>
+          <p>Honestly, we spent more time <b>planning how to troll people</b> than actually playing the game. We weren't professional gamers. We were professional time-wasters.</p>
+        </div>
+      </article>
+
+      <!-- INSTAGRAM -->
+      <article class="joke frame rv full">
+        <div class="top"><span>File 05 · Social Media Dept.</span><span>Pending since forever</span></div>
+        <div class="insta">
+          <div class="app">
+            <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></div>
+            <div class="meta"><b>Instagram</b><span>Requested by: Vatsal · Installed by: not Odette</span></div>
+          </div>
+          <div class="dl"><i id="dlbar"></i></div>
+          <div class="dlt"><span id="dltext">Downloading…</span><span id="dlpct">0%</span></div>
+          <div class="chat" aria-label="A dramatisation">
+            <div class="bub her">📸 sent a Spotlight<small>her, again</small></div>
+            <div class="bub her">📸 sent a Spotlight</div>
+            <div class="bub me">did you see my question tho?<small>me, ignored</small></div>
+            <div class="bub her">📸 sent a Spotlight</div>
+          </div>
+        </div>
+        <div class="in">
+          <h3>STILL WAITING FOR INSTAGRAM</h3>
+          <p>I am <b>still waiting</b> for you to download Instagram, so that at least I can spam your reels too. Just sometimes. As revenge.</p>
+          <p>Because right now it's a one-way street: you send Spotlight after Spotlight, <b>never answer a single question</b>, and somehow still expect me to answer every one of yours. On time. With details.</p>
+          <p>The download bar is stuck at 99%. Just like my patience. 🙂</p>
+        </div>
+      </article>
+    </div>
+  </div>
+  <span class="egg" aria-hidden="true">ANGRY</span>
+</section>
+
+<!-- ============ 07 ACHIEVEMENT ============ -->
+<section id="achieve">
+  <svg class="seal" aria-hidden="true" style="opacity:.25"><use href="#seal"/></svg>
+  <div class="wrap">
+    <div class="divider rv">✦</div>
+    <p class="kicker rv">Not every victory happens inside a game</p>
+    <h2 class="h2 rv">AN ACHIEVEMENT WORTH <span class="shine">CELEBRATING</span></h2>
+    <div class="trophy rv" aria-hidden="true">
+      <div class="glow"></div>
+      <svg viewBox="0 0 200 200">
+        <defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#8DEBFF"/><stop offset="1" stop-color="#174E85"/></linearGradient>
+          <linearGradient id="cg2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B7B5F5"/><stop offset="1" stop-color="#102C59"/></linearGradient></defs>
+        <polygon points="100,10 150,70 100,190 50,70" fill="url(#cg)"/>
+        <polygon points="100,10 150,70 100,95" fill="#fff" fill-opacity=".35"/>
+        <polygon points="50,70 100,95 100,190" fill="url(#cg2)" fill-opacity=".7"/>
+        <polygon points="100,10 50,70 100,95" fill="#fff" fill-opacity=".15"/>
+        <g fill="#fff"><circle cx="160" cy="40" r="2"/><circle cx="40" cy="120" r="1.5"/><circle cx="165" cy="140" r="1.5"/></g>
+      </svg>
+    </div>
+    <div class="ach-banner frame rv">
+      <div class="u">🏆 Achievement Unlocked</div>
+      <h3 class="shine">ODT: THE NEVER-GIVE-UP ARC</h3>
+      <p>Unlocked through hard work, patience, and determination.</p>
+    </div>
+    <div class="xp rv"><div class="bar"><i id="xpbar"></i></div><div class="lbl"><span>EFFORT</span><span id="xptext">0%</span></div></div>
+    <div class="proud frame rv">
+      <p>Now, enough trolling for a moment.</p>
+      <p>I know I've joked quite a lot about your 10th-grade marks and probably made more than enough comments about your academics.</p>
+      <p>But there's something I genuinely want you to know.</p>
+      <p>I saw how hard you worked.</p>
+      <p>I know it wasn't always easy. There was a lot happening around you, especially during 12th, and despite everything, you kept practising, kept trying, and kept improving.</p>
+      <p>And look at you now.</p>
+      <p>The improvement you've made is something you should genuinely be proud of.</p>
+      <p>It wasn't luck. It wasn't some magical academic transformation overnight. It was your effort, your consistency, and the fact that you didn't just give up.</p>
+      <p>You don't have to be a scholar who knows every single concept perfectly. Neither of us is Einstein, and let's be honest, sometimes even the simplest questions manage to defeat us.</p>
+      <p>We know the concepts. We understand things. We just occasionally make silly mistakes because apparently our brains decide to take a vacation at the worst possible moment.</p>
+      <p>And trust me, I'm probably worse at it than you.</p>
+      <p>So please don't be too hard on yourself when things don't go perfectly. You've come a long way, and I hope you give yourself enough credit for that.</p>
+      <p>I'm genuinely proud of you. Keep going, because there's so much more you're capable of achieving.</p>
+    </div>
+  </div>
+  <span class="egg" aria-hidden="true">that u left</span>
+</section>
+
+<!-- ============ CINEMATIC INTERLUDE 2 ============ -->
+<section class="cine" id="cine2" aria-label="Interlude">
+  <video class="lazyvid" data-src="assets/video/cine_b.mp4" poster="assets/video/cine_b.jpg" muted playsinline loop preload="none"></video>
+  <div class="veil"></div>
+  <div class="q"><p class="rv">Some things are easier to write than say.</p><small class="rv">incoming letter · priority: legendary</small></div>
+</section>
+
+<!-- ============ 08 LETTER ============ -->
+<section id="letter">
+  <div class="letter-side rv" style="left:3%;top:22%;transform:rotate(-6deg)"><img loading="lazy" src="assets/thumb/IMG20260815171229.jpg" alt=""></div>
+  <div class="letter-side rv" style="right:3%;top:38%;transform:rotate(5deg)"><img loading="lazy" src="assets/thumb/IMG20260815170427.jpg" alt=""></div>
+  <div class="letter-side rv" style="left:4%;top:62%;transform:rotate(4deg)"><img loading="lazy" src="assets/thumb/IMG_20260815_170237.jpg" alt=""></div>
+  <div class="letter-side rv" style="right:4%;top:78%;transform:rotate(-5deg)"><img loading="lazy" src="assets/thumb/IMG20260815171205.jpg" alt=""></div>
+  <div class="wrap">
+    <p class="kicker rv">Sealed with love</p>
+    <h2 class="h2 rv">A MESSAGE FROM YOUR <span class="shine">FORMER TEAMMATE</span></h2>
+    <div class="envelope-wrap rv">
+      <button class="envelope" id="envelope" aria-label="Open the letter" aria-expanded="false">
+        <div class="back"></div><div class="peek"></div><div class="front"></div><div class="flap"></div>
+        <div class="wax">🦢</div><div class="to">for Odette</div>
+      </button>
+      <p class="tap">Tap the envelope</p>
+    </div>
+
+    <article class="paper" id="paper">
+      <h1 class="lp">To Odette, my favourite little menace. 💗</h1>
+      <p class="lp big">460 days. That's approximately 11,040 hours, 662,400 minutes, and an unreasonable amount of nonsense.</p>
+      <p class="lp">And somehow, here we are.</p>
+      <p class="lp">Who would've thought that a random game of Mobile Legends would turn into a friendship with this many memories, arguments, stupid jokes, late-night conversations, and questionable English vocabulary?</p>
+      <p class="lp">Certainly not me.</p>
+
+      <h3 class="lp">How it all started...</h3>
+      <p class="lp">I still remember how we started talking. Mobile Legends. Just a game. A couple of matches, some random trolling, and eventually, it became something we actually looked forward to.</p>
+      <p class="lp">Those ML days were something else.</p>
+      <p class="lp">The troll games, the ridiculous strategies, the moments when neither of us was playing seriously, and the times when we'd just wait for the entire day to end because we knew we'd get to play together at night.</p>
+      <p class="lp">Honestly, I think we spent more time planning how to troll people than actually playing the game.</p>
+      <p class="lp">And somehow, that was the fun part.</p>
+      <p class="lp">We had our own little world in those matches. Random chaos, questionable decisions, unnecessary arguments about strategies, and a lot of laughing at things that probably weren't even that funny.</p>
+      <p class="lp">Then came Roblox, Sky, and all the other adventures. Every game somehow became an opportunity to create another ridiculous memory.</p>
+      <p class="lp">We weren't exactly professional gamers, but we were definitely professional time-wasters.</p>
+      <p class="lp">And I wouldn't exchange those moments for anything.</p>
+
+      <h3 class="lp">The endless conversations...</h3>
+      <p class="lp">It was never just about games, though.</p>
+      <p class="lp">Somehow, our conversations went from discussing a random game strategy to family dramas, life problems, random thoughts, and literally anything that came to mind.</p>
+      <p class="lp">We could start talking about one thing and end up discussing something completely unrelated two hours later.</p>
+      <p class="lp">There were serious conversations, stupid conversations, motivational conversations, and conversations where I genuinely questioned what was happening inside either of our brains.</p>
+      <p class="lp">But that's what made them special.</p>
+      <p class="lp">It was nice having someone to talk to without having to think too much about what to say next.</p>
+      <p class="lp">And those nights when we'd just keep talking, forgetting how late it was getting? Yeah, those are memories I'll always appreciate.</p>
+
+      <h3 class="lp">A little something about your disappearing act...</h3>
+      <p class="lp">Now, let's address the elephant in the room.</p>
+      <p class="lp">Mobile Legends? Gone.</p>
+      <p class="lp">Roblox? Occasionally missing.</p>
+      <p class="lp">Calls? Apparently an extremely premium feature that requires a subscription.</p>
+      <p class="lp">And you? Busy living your independent protagonist life, playing games by yourself and conveniently forgetting that you once had a teammate.</p>
+      <p class="lp">I mean, it's fine. Totally fine. I'm absolutely not keeping track. 🙂</p>
+      <p class="lp">Apparently, I went from being your gaming partner to being a historical figure in your gaming career.</p>
+      <p class="lp">But jokes aside, I know life gets busy. Things change, priorities change, schedules get messy, and sometimes people just don't get as much time to talk as they used to.</p>
+      <p class="lp">And that's okay.</p>
+      <p class="lp">I don't expect us to recreate every single thing we used to do. I just hope you know that those memories still mean a lot to me.</p>
+
+      <h3 class="lp">The CCTV department deserves recognition.</h3>
+      <p class="lp">One thing that will probably never change is my absolutely suspicious ability to guess what you're doing.</p>
+      <p class="lp">At this point, I genuinely think you should check your surroundings.</p>
+      <p class="lp">Because how am I guessing things with such accuracy?</p>
+      <p class="lp">You probably think I have CCTV cameras installed around you, monitoring your every move, predicting your next decision, and somehow knowing what's happening before you even tell me.</p>
+      <p class="lp">Don't worry, though.</p>
+      <p class="lp">The cameras are exclusively installed for you. Nobody else is being monitored.</p>
+      <p class="lp">Your privacy is safe. Your personal surveillance department is fully operational. :))</p>
+      <p class="lp">Honestly, I don't know whether I'm just extremely observant or whether you are simply that predictable.</p>
+      <p class="lp">Let's go with the first one. It sounds better for my reputation.</p>
+
+      <h3 class="lp">And now, about your legendary English...</h3>
+      <p class="lp"><span class="edible">EDIBLE.</span></p>
+      <p class="lp">I repeat.</p>
+      <p class="lp"><span class="edible">EDIBLE.</span></p>
+      <p class="lp">Not ELIGIBLE.</p>
+      <p class="lp">I don't think I'll ever recover from that one.</p>
+      <p class="lp">There are probably several other entries in your personal dictionary that deserve to be documented, but unfortunately, my memory isn't as powerful as my CCTV system.</p>
+      <p class="lp">And don't worry, I'm not judging.</p>
+      <p class="lp">We all have our moments. Some people make spelling mistakes, some people invent entirely new vocabulary, and some people confidently use words that belong in a completely different sentence.</p>
+      <p class="lp">You just happen to be an innovator in the English language.</p>
+      <p class="lp">Keep going. One day, dictionaries will have to adapt to you.</p>
+
+      <h3 class="lp">But seriously, I'm proud of you.</h3>
+      <p class="lp">Now, enough trolling for a moment.</p>
+      <p class="lp">I know I've joked quite a lot about your 10th-grade marks and probably made more than enough comments about your academics.</p>
+      <p class="lp">But there's something I genuinely want you to know.</p>
+      <p class="lp">I saw how hard you worked.</p>
+      <p class="lp">I know it wasn't always easy. There was a lot happening around you, especially during 12th, and despite everything, you kept practising, kept trying, and kept improving.</p>
+      <p class="lp">And look at you now.</p>
+      <p class="lp">The improvement you've made is something you should genuinely be proud of.</p>
+      <p class="lp">It wasn't luck. It wasn't some magical academic transformation overnight. It was your effort, your consistency, and the fact that you didn't just give up.</p>
+      <p class="lp">And honestly, that's what matters.</p>
+      <p class="lp">You don't have to be a scholar who knows every single concept perfectly. Neither of us is Einstein, and let's be honest, sometimes even the simplest questions manage to defeat us.</p>
+      <p class="lp">We know the concepts. We understand things. We just occasionally make silly mistakes because apparently our brains decide to take a vacation at the worst possible moment.</p>
+      <p class="lp">And trust me, I'm probably worse at it than you.</p>
+      <p class="lp">So please don't be too hard on yourself when things don't go perfectly. You've come a long way, and I hope you give yourself enough credit for that.</p>
+      <p class="lp">I'm genuinely proud of you. Keep going, because there's so much more you're capable of achieving.</p>
+
+      <h3 class="lp">Something I should probably say...</h3>
+      <p class="lp">I know we don't talk as much anymore.</p>
+      <p class="lp">And I know I've been quite busy myself. There have been days when I could've texted, called, or simply checked in, but I didn't.</p>
+      <p class="lp">I won't sit here and pretend that everything is exactly the same as it used to be.</p>
+      <p class="lp">It's different now.</p>
+      <p class="lp">And I don't blame you for that. Life happens. We get caught up in our own things, responsibilities pile up, and sometimes we unintentionally become distant from people who once occupied a huge part of our everyday routine.</p>
+      <p class="lp">But I do want to say I'm sorry.</p>
+      <p class="lp">I'm sorry if I haven't been the best friend lately. I'm sorry for the times I wasn't around, the conversations I didn't initiate, and the moments when I could've made more of an effort.</p>
+      <p class="lp">I know there have been disagreements, arguments, and moments when we probably didn't understand each other very well.</p>
+      <p class="lp">But I guess every friendship has its share of those things. Not every day is perfect, and not every disagreement needs to become the end of something good.</p>
+      <p class="lp">In a weird way, all those little disputes, misunderstandings, laughs, and random moments have made this friendship what it is today.</p>
+      <p class="lp">I don't expect things to go back to exactly how they were. I don't want this message to become some emotional contract demanding more time or attention.</p>
+      <p class="lp">I just want you to know that I'm grateful.</p>
+      <p class="lp">Grateful that a random Mobile Legends game introduced me to you. Grateful for all those nights, games, conversations, jokes, and memories.</p>
+      <p class="lp">And even if we don't talk every day, that doesn't erase any of it.</p>
+      <p class="lp">You have been a wonderful part of these 460 days, and I hope you know that.</p>
+
+      <h3 class="lp">One last thing...</h3>
+      <p class="lp">As you enter another year of your life, I hope you get everything you've been working towards.</p>
+      <p class="lp">I hope you keep growing, keep improving, keep laughing, and keep being your wonderfully chaotic self.</p>
+      <p class="lp">I hope you find happiness in the little things, meet good people, achieve the things you dream about, and never lose that determination that got you through the difficult days.</p>
+      <p class="lp">Don't let silly mistakes, bad days, or temporary setbacks make you question yourself.</p>
+      <p class="lp">And please, for the love of everything, learn the difference between edible and eligible.</p>
+      <p class="lp">Some things are simply too important to ignore.</p>
+      <p class="lp">I hope we get to make more memories, have more ridiculous conversations, play a few games together again someday, and give each other more reasons to laugh.</p>
+      <p class="lp">Maybe one day we'll look back at this website and laugh about how dramatic I was being.</p>
+      <p class="lp">Or maybe you'll just roast me for writing an entire essay about you.</p>
+      <p class="lp">Either way, that's very on-brand for us.</p>
+      <p class="lp big">Thank you for being a part of my life, Odette.</p>
+      <p class="lp">And remember, even if the Mobile Legends era has officially ended, your former gaming partner has not forgotten the legacy.</p>
+      <p class="lp">Now go enjoy your birthday. Eat something nice, smile a lot, take pictures, and have the most amazing day.</p>
+      <p class="lp">You deserve it.</p>
+      <p class="lp hb">Happy Birthday, Odette! 💗</p>
+      <p class="lp sign">Your former Mobile Legends teammate,<br>unofficial CCTV operator, professional troll,<br>and occasionally available friend.</p>
+      <p class="lp ps"><b>P.S.</b> Your gaming partner is still waiting for that one call. Just saying. :))</p>
+      <p class="lp ps"><b>P.P.S.</b> No pressure. But the CCTV cameras are watching. 👀</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 09 CAKE ============ -->
+<section id="cake">
+  <svg class="seal" aria-hidden="true" style="opacity:.3"><use href="#seal"/></svg>
+  <div class="wrap">
+    <p class="kicker rv">Final Objective</p>
+    <h2 class="h2 rv">DESTROY THE <span class="shine">BIRTHDAY TURRET</span></h2>
+    <p class="lead rv" style="margin-bottom:24px">Three candles stand between you and victory. Tap each one to make a wish.</p>
+    <div class="arena rv" id="arena">
+      <div class="ring"></div><div class="ring b"></div><div class="floor"></div>
+      <div class="cakebox">
+        <div class="plate"></div>
+        <div class="tier t1"><div class="gems"><i></i><i></i><i></i><i></i><i></i></div><div class="txt">Happy Birthday</div></div>
+        <div class="tier t2"><div class="gems"><i></i><i></i><i></i></div><div class="txt">Odette</div></div>
+        <div class="tier t3"></div>
+        <div class="candles">
+          <button class="candle" aria-label="Candle 1"><span class="flame"></span><span class="smoke"></span></button>
+          <button class="candle" aria-label="Candle 2"><span class="flame"></span><span class="smoke"></span></button>
+          <button class="candle" aria-label="Candle 3"><span class="flame"></span><span class="smoke"></span></button>
+        </div>
+        <div class="topper" aria-hidden="true">🦢</div>
+      </div>
+    </div>
+    <p class="cake-hint" id="cakeHint" aria-live="polite">Turret HP: 3 / 3</p>
+    <div class="cake-btns"><button class="btn" id="blowAll">🌬️ Swan Song (blow all)</button></div>
+    <div class="wishes">
+      <div class="w frame"><div class="e">✨</div><div><b>Wish 01 · Unlocked</b><span>A year where things go your way, and the bad days don't stay long.</span></div></div>
+      <div class="w frame"><div class="e">🌙</div><div><b>Wish 02 · Unlocked</b><span>More laughs, good people, and dreams that actually come true.</span></div></div>
+      <div class="w frame"><div class="e">🦢</div><div><b>Wish 03 · Unlocked</b><span>That you never lose the determination that got you this far.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 FINALE ============ -->
+<section id="finale">
+  <video class="bgvid lazyvid" data-src="assets/video/charm_art.mp4" poster="assets/video/charm_art.jpg" muted playsinline loop preload="none"></video>
+  <div class="veil"></div>
+  <div class="feathers" id="feathers" aria-hidden="true"></div>
+  <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+  <div class="wrap" style="padding-top:8vh">
+    <h2 class="fin-q rv">THE FINAL CHAPTER?</h2>
+    <p class="fin-a rv">Not really. Just the beginning of another year.</p>
+    <h2 class="fin-hb shine rv">HAPPY BIRTHDAY,<br>ODETTE!</h2>
+    <p class="fin-msg rv">May your next chapter be even more magical than the last.</p>
+    <p class="fin-thanks rv">Thank you for all 460 days of memories. 💗</p>
+    <div class="collage rv" id="collage"></div>
+    <div class="cake-btns rv" style="margin-top:46px"><button class="btn" id="replay">↺ REPLAY OUR MEMORIES</button></div>
+    <p class="sig rv">Made with love, memories, and an unreasonable amount of trolling.<b>— Vatsal</b></p>
+  </div>
+  <span class="egg" aria-hidden="true">MLBB 😤</span>
+</section>
+
+</main>
+
+<!-- lightbox -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="Memory viewer">
+  <span class="count" id="lbCount"></span>
+  <button class="x" id="lbClose" aria-label="Close">✕</button>
+  <div class="stage" id="lbStage"></div>
+  <p class="cap" id="lbCap"></p>
+  <button class="nv pv" id="lbPrev" aria-label="Previous">‹</button>
+  <button class="nv nx" id="lbNext" aria-label="Next">›</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

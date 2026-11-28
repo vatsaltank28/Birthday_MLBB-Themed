@@ -1,0 +1,5 @@
+_src/
+Photos/
+*.bak
+.DS_Store
+Thumbs.db
