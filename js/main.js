@@ -328,7 +328,7 @@
       $$(".lp", paper).forEach(p => lio.observe(p));
       HAS_GSAP && ScrollTrigger.refresh();
       lenis && lenis.resize && lenis.resize();
-      scrollTo(paper, { offset: -30 });
+      scrollTo(paper, { offset: innerWidth >= 760 ? -90 : -30 });
     }, 900);
   });
   function readProgress() {

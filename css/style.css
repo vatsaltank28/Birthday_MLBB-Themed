@@ -456,3 +456,21 @@ canvas#confetti{position:fixed;inset:0;pointer-events:none;z-index:75}
   .arena .floor,.trophy .glow,.fav-glow{animation:none}
 }
 #swan{border:0;box-shadow:none;background:radial-gradient(circle,transparent 55%,rgba(141,235,255,.9) 62%,rgba(183,181,245,.5) 68%,transparent 72%)}
+
+/* ================= LAYOUT FIXES (laptop + phone) ================= */
+h1,h2,h3,.h2,.lead,.fin-msg,.cine .q p{text-wrap:balance}
+.intro-inner{max-width:min(1000px,100%)}
+.intro-name{white-space:nowrap;font-size:clamp(44px,14vw,132px);letter-spacing:.06em}
+@media(min-width:900px){
+  .hero-card{width:min(520px,100%,calc((100svh - 170px) * .8))}
+  .skills{max-width:1000px;margin-left:auto;margin-right:auto}
+}
+/* banner: always fits on one line */
+#banner{width:min(94vw,680px);padding:20px 18px 18px}
+#banner .t{font-size:clamp(26px,7.6vw,56px);white-space:nowrap;letter-spacing:.04em}
+#banner .s{font-size:clamp(10px,2.8vw,13px);letter-spacing:.3em}
+/* envelope never covers the heading */
+.envelope-wrap{padding-top:clamp(70px,10vw,110px)}
+.envelope.open .peek{transform:translateY(-22%)}
+.h2{overflow-wrap:break-word;hyphens:manual}
+.fin-hb{font-size:clamp(34px,10vw,100px)}
