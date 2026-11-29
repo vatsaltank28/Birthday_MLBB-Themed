@@ -37,7 +37,7 @@
   const tl = $("#timeline"), dots = $("#tlDots");
   S.timeline.forEach((c, i) => {
     const media = c.media
-      ? `<img loading="lazy" src="${c.media}" alt="${c.title}">`
+      ? `<img loading="lazy" src="${c.media}" alt="${c.title}"${c.pos ? ` style="object-position:${c.pos}"` : ""}>`
       : `<div class="ph"><b>${c.icon}</b>${c.cap}</div>`;
     tl.insertAdjacentHTML("beforeend", `
       <article class="ch frame">

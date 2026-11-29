@@ -9,7 +9,7 @@ window.SITE = {
     { icon: "🤡", title: "The Troll Era",          text: "Professional gamers? Absolutely not. Professional time-wasters? Without a doubt.", media: "assets/img/match5.jpg", cap: "Naughty Joker Harley. Says it all." },
     { icon: "🌙", title: "The Late Night Era",     text: "Waiting for the entire day to end just so we could play and talk at night.", media: "assets/img/match2.jpg", cap: "\"howw r u yase\"" },
     { icon: "🧱", title: "The Roblox Adventures",  text: "New games, new strategies, same questionable decisions.", media: "assets/img/IMG20260815170506.jpg", cap: "Roblox, chaos edition" },
-    { icon: "☁️", title: "The Sky Adventures",     text: "Another game, another collection of memories.", media: null, cap: "Sky memories" },
+    { icon: "☁️", title: "The Sky Adventures",     text: "Another game, another collection of memories.", media: "assets/img/sky.jpg", pos: "50% 18%", cap: "Sky memories" },
     { icon: "💬", title: "The Endless Conversations", text: "From gaming strategies to family dramas and life discussions. Somehow, every conversation found a way to last hours.", media: "assets/img/match4.jpg", cap: "\"naaa\": a classic TATSU? reply" }
   ],
 
